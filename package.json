@@ -1,0 +1,30 @@
+{
+  "name": "node_js",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "tuanhung"
+  ],
+  "homepage": "https://github.com/caoquangtuanhung2004/nodejs#readme",
+  "bugs": {
+    "url": "https://github.com/caoquangtuanhung2004/nodejs/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/caoquangtuanhung2004/nodejs.git"
+  },
+  "license": "ISC",
+  "author": "tuanhung",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon --inspect index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
